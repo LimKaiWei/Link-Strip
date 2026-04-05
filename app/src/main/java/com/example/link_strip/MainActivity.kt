@@ -133,7 +133,7 @@ fun AppScreen(initialText: String, settings: SettingsManager, onShare: (String) 
     }
 
     Scaffold(
-        topBar = { TopAppBar(title = { Text("Link Stripper") }) }
+        topBar = { TopAppBar(title = { Text("Link Strip") }) }
     ) { padding ->
         Column(
             modifier = Modifier
